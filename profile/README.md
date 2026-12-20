@@ -9,6 +9,8 @@
 
 **Speedwork Social** is a B2B LinkedIn marketing agency: LinkedIn Ads, outbound lead generation and executive thought leadership.
 
+LinkedIn Ads Certified Agency. $100M+ in LinkedIn ad spend managed for 500+ B2B companies since 2016.
+
 ### LinkedIn Ads MCP
 
 [**linkedin-ads**](https://github.com/speedworksocial/linkedin-ads): a hosted MCP server that connects Claude, ChatGPT, Cursor and other AI apps to your LinkedIn ad accounts and Company Pages. Server address: `https://mcp.speedworksocial.com/mcp`. Setup: https://mcp.speedworksocial.com/start
